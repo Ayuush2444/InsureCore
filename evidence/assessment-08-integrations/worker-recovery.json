@@ -1,0 +1,7 @@
+{
+  "scenario": "Redis unavailable during policy issuance",
+  "before": "b6bad572-4b95-46dc-b802-dd74eca3d525|FAILED|3",
+  "policy": "ACTIVE",
+  "after": "b6bad572-4b95-46dc-b802-dd74eca3d525|DELIVERED|1",
+  "retry": "QUEUED"
+}

@@ -1,0 +1,622 @@
+{
+  "info": {
+    "name": "InsureCore Local API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{accessToken}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:12412/api/v1"
+    },
+    {
+      "key": "accessToken",
+      "value": ""
+    },
+    {
+      "key": "recordId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "List products",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/products"
+      }
+    },
+    {
+      "name": "List quotes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/quotes"
+      }
+    },
+    {
+      "name": "List policies",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/policies"
+      }
+    },
+    {
+      "name": "List endorsements",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/endorsements"
+      }
+    },
+    {
+      "name": "List claims",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/claims"
+      }
+    },
+    {
+      "name": "List settlements",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/settlements"
+      }
+    },
+    {
+      "name": "List customers",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/customers"
+      }
+    },
+    {
+      "name": "List users",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/users"
+      }
+    },
+    {
+      "name": "List notifications",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/notifications"
+      }
+    },
+    {
+      "name": "List integrations",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/integrations"
+      }
+    },
+    {
+      "name": "List jobs",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/jobs"
+      }
+    },
+    {
+      "name": "List audit",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/audit"
+      }
+    },
+    {
+      "name": "List incidents",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/incidents"
+      }
+    },
+    {
+      "name": "Current identity",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/me"
+      }
+    },
+    {
+      "name": "Claims report",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/analytics"
+      }
+    },
+    {
+      "name": "List claim evidence",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/claims/{{recordId}}/evidence"
+      }
+    },
+    {
+      "name": "Download authorized evidence",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/evidence/{{recordId}}"
+      }
+    },
+    {
+      "name": "Register a policyholder",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/auth/register",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"{{name}}\",\"email\":\"{{email}}\",\"password\":\"{{password}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "auth": {
+          "type": "noauth"
+        }
+      }
+    },
+    {
+      "name": "Create session",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"{{email}}\",\"password\":\"{{password}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "auth": {
+          "type": "noauth"
+        }
+      }
+    },
+    {
+      "name": "Rotate refresh token",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/auth/refresh",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"refreshToken\":\"{{refreshToken}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "auth": {
+          "type": "noauth"
+        }
+      }
+    },
+    {
+      "name": "Revoke session",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{baseUrl}}/auth/logout"
+      }
+    },
+    {
+      "name": "Request password reset",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/auth/forgot",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"{{email}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "auth": {
+          "type": "noauth"
+        }
+      }
+    },
+    {
+      "name": "Consume one-time token",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/auth/reset",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"token\":\"{{token}}\",\"password\":\"{{password}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "auth": {
+          "type": "noauth"
+        }
+      }
+    },
+    {
+      "name": "Publish product version",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/products",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"{{name}}\",\"description\":\"{{description}}\",\"base\":\"1200.50\",\"limit\":\"1200.50\",\"deductible\":\"1200.50\",\"exclusions\":[]}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Request a rated quote",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/quotes",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"productId\":\"{{productId}}\",\"customerId\":\"{{customerId}}\",\"risk\":\"standard\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Create a synthetic customer",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/customers",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"{{name}}\",\"email\":\"{{email}}\",\"region\":\"{{region}}\",\"password\":\"{{password}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Record underwriting decision",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/quotes/{{recordId}}/underwriting",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"approved\":true,\"reason\":\"{{reason}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Issue policy with simulated charge",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/quotes/{{recordId}}/issue",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"payment\":\"success\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Renew eligible policy",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{baseUrl}}/policies/{{recordId}}/renew"
+      }
+    },
+    {
+      "name": "Request insured name amendment",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/policies/{{recordId}}/endorsements",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"{{name}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Apply endorsement",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{baseUrl}}/endorsements/{{recordId}}/apply"
+      }
+    },
+    {
+      "name": "Submit eligible claim",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/claims",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"policyId\":\"{{policyId}}\",\"incident\":\"{{incident}}\",\"category\":\"{{category}}\",\"description\":\"{{description}}\",\"amount\":\"1200.50\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Attach supporting evidence",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/claims/{{recordId}}/evidence",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"filename\":\"{{filename}}\",\"mediaType\":\"application/pdf\",\"content\":\"{{content}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Verify evidence integrity",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{baseUrl}}/evidence/{{recordId}}/verify"
+      }
+    },
+    {
+      "name": "Advance claims and settlements",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/claims/{{recordId}}/actions",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"action\":\"assign\",\"reason\":\"{{reason}}\",\"officerId\":\"{{officerId}}\",\"payment\":\"success\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Change user role and revoke sessions",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/users/{{recordId}}/role",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"role\":\"policyholder\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Requeue failed notification",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{baseUrl}}/jobs/{{recordId}}/retry"
+      }
+    },
+    {
+      "name": "Simulate identity verification",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/integrations/identity",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"reference\":\"SYN-12345\",\"outcome\":\"verified\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Record incident report",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/incidents",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"summary\":\"{{summary}}\",\"findings\":\"{{findings}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Record verified sandbox event",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/webhooks/payment",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"id\":\"{{id}}\",\"status\":\"success\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "auth": {
+          "type": "noauth"
+        }
+      }
+    }
+  ]
+}

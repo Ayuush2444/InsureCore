@@ -1,0 +1,40 @@
+{
+  "data": {
+    "total": 8,
+    "status": {
+      "SETTLED": 1,
+      "SETTLEMENT_PENDING": 1,
+      "APPROVED": 1,
+      "REJECTED": 1,
+      "EVIDENCE_REQUIRED": 1,
+      "SUBMITTED": 2,
+      "APPEAL_SUBMITTED": 1
+    },
+    "products": {
+      "Business Property": 1,
+      "Pet Wellness": 1,
+      "Auto Plus": 1,
+      "Travel Select": 1,
+      "Rental Protection": 1,
+      "Personal Accident": 1,
+      "Home Essentials": 1,
+      "Motorcycle Cover": 1
+    },
+    "regions": {
+      "South": 2,
+      "West": 2,
+      "Central": 2,
+      "North": 2
+    },
+    "monthly": {
+      "2026-11": 8
+    },
+    "averageHours": null,
+    "medianHours": null,
+    "settled": "1400.00",
+    "backlog": 4,
+    "highValue": [],
+    "possibleDuplicates": [],
+    "frequentCustomers": []
+  }
+}

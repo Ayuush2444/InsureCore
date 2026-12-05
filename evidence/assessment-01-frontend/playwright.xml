@@ -1,0 +1,24 @@
+<testsuites id="" name="" tests="10" failures="0" skipped="0" errors="0" time="7.641146000000001">
+<testsuite name="portal.spec.ts" timestamp="2026-12-05T11:42:22.985Z" hostname="" tests="10" failures="0" skipped="0" time="6.706" errors="0">
+<testcase name="policyholder workspace loads live data" classname="portal.spec.ts" time="1.035">
+</testcase>
+<testcase name="agent workspace loads live data" classname="portal.spec.ts" time="0.374">
+</testcase>
+<testcase name="underwriter workspace loads live data" classname="portal.spec.ts" time="0.361">
+</testcase>
+<testcase name="claims workspace loads live data" classname="portal.spec.ts" time="0.402">
+</testcase>
+<testcase name="finance workspace loads live data" classname="portal.spec.ts" time="0.358">
+</testcase>
+<testcase name="admin workspace loads live data" classname="portal.spec.ts" time="0.594">
+</testcase>
+<testcase name="register, request quote, and issue policy" classname="portal.spec.ts" time="1.278">
+</testcase>
+<testcase name="mobile dashboard navigation" classname="portal.spec.ts" time="0.479">
+</testcase>
+<testcase name="submit supporting evidence and verify its download" classname="portal.spec.ts" time="1.115">
+</testcase>
+<testcase name="renders the Express Swagger contract" classname="portal.spec.ts" time="0.71">
+</testcase>
+</testsuite>
+</testsuites>

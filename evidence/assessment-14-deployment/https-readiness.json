@@ -1,0 +1,10 @@
+{
+  "host": "localhost:14412",
+  "certificate_verified": true,
+  "readiness": {
+    "status": "ready"
+  },
+  "portal_status": 200,
+  "authenticated_api_status": 200,
+  "logout_status": 204
+}

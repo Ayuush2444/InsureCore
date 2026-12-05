@@ -1,0 +1,90 @@
+name: insurecore
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: insurecore
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run scripts/setup.ps1 first}
+      POSTGRES_DB: insurecore
+    ports: ["127.0.0.1:56432:5432"]
+    volumes:
+      - ./.local-data/postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U insurecore -d insurecore"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server","--appendonly","yes"]
+    ports: ["127.0.0.1:57379:6379"]
+    volumes:
+      - ./.local-data/redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  analytics:
+    build:
+      context: .
+      dockerfile: analytics-service/Dockerfile
+    ports: ["127.0.0.1:12812:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  api:
+    build: ./backend
+    environment: &api
+      DATABASE_URL: postgresql://insurecore:${POSTGRES_PASSWORD}@postgres:5432/insurecore
+      JWT_SECRET: ${JWT_SECRET}
+      WEBHOOK_SECRET: ${WEBHOOK_SECRET}
+      DEMO_PASSWORD: ${DEMO_PASSWORD}
+      ANALYTICS_URL: http://analytics:8000
+      PORT: 4000
+      BIND_HOST: 0.0.0.0
+      REDIS_URL: redis://redis:6379
+    ports: ["127.0.0.1:12412:4000"]
+    volumes:
+      - ./database:/database:ro
+    command: ["sh","-c","node scripts/migrate.mjs /database && node scripts/seed.mjs && node dist/server.js"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      analytics: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","node","-e","fetch('http://127.0.0.1:4000/ready').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+  worker:
+    build:
+      context: .
+      dockerfile: workers/Dockerfile
+    environment: *api
+    depends_on:
+      api: {condition: service_healthy}
+      redis: {condition: service_healthy}
+  frontend:
+    build: ./frontend
+    environment:
+      NEXT_TELEMETRY_DISABLED: "1"
+    ports: ["127.0.0.1:12312:3000"]
+    depends_on:
+      api: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","node","-e","fetch('http://127.0.0.1:3000').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+  proxy:
+    image: caddy:2-alpine
+    profiles: ["https"]
+    ports: ["127.0.0.1:14412:443"]
+    volumes:
+      - ./infrastructure/Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./.local-data/caddy:/data
+      - ./.local-data/caddy-config:/config
+    depends_on:
+      frontend: {condition: service_healthy}

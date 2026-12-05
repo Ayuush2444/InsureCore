@@ -1,0 +1,5 @@
+ customers | products | policies | claims | payments 
+-----------+----------+----------+--------+----------
+        51 |       10 |       13 |      9 |       14
+(1 row)
+

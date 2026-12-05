@@ -1,0 +1,9 @@
+{
+  "response": {
+    "error": {
+      "message": "Sign in to continue",
+      "requestId": "f35045f5-9290-4817-9da1-f629526f538a"
+    }
+  },
+  "status": 401
+}

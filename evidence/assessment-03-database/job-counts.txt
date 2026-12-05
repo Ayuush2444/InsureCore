@@ -1,0 +1,5 @@
+  status   | count 
+-----------+-------
+ DELIVERED |     1
+(1 row)
+

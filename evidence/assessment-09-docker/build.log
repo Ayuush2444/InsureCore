@@ -1,0 +1,275 @@
+ Image insurecore-analytics Building 
+ Image insurecore-api Building 
+ Image insurecore-worker Building 
+ Image insurecore-frontend Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.94kB done
+#1 DONE 0.0s
+
+#2 [analytics internal] load build definition from Dockerfile
+#2 transferring dockerfile: 252B done
+#2 DONE 0.0s
+
+#3 [api internal] load build definition from Dockerfile
+#3 transferring dockerfile: 236B done
+#3 DONE 0.0s
+
+#4 [frontend internal] load build definition from Dockerfile
+#4 transferring dockerfile: 192B done
+#4 DONE 0.0s
+
+#5 [worker internal] load build definition from Dockerfile
+#5 transferring dockerfile: 186B 0.0s done
+#5 DONE 0.0s
+
+#6 [worker internal] load metadata for docker.io/library/node:22-alpine
+#6 DONE 1.7s
+
+#7 [analytics internal] load metadata for docker.io/library/python:3.12-slim
+#7 DONE 1.7s
+
+#8 [frontend internal] load .dockerignore
+#8 transferring context: 90B done
+#8 DONE 0.0s
+
+#9 [analytics internal] load .dockerignore
+#9 transferring context: 133B 0.0s done
+#9 DONE 0.0s
+
+#10 [api internal] load .dockerignore
+#10 transferring context: 63B 0.0s done
+#10 DONE 0.0s
+
+#11 [analytics internal] load build context
+#11 transferring context: 265B done
+#11 DONE 0.0s
+
+#12 [worker internal] load build context
+#12 transferring context: 118.07kB 0.0s done
+#12 DONE 0.0s
+
+#13 [worker 1/6] FROM docker.io/library/node:22-alpine@sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694
+#13 resolve docker.io/library/node:22-alpine@sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694 0.0s done
+#13 DONE 0.0s
+
+#14 [analytics 1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#14 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#14 DONE 0.0s
+
+#15 [frontend 2/6] WORKDIR /app
+#15 CACHED
+
+#16 [analytics 2/5] WORKDIR /app
+#16 CACHED
+
+#17 [analytics 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#17 CACHED
+
+#18 [analytics 3/5] COPY requirements.txt .
+#18 CACHED
+
+#19 [analytics 5/5] COPY analytics-service/ .
+#19 CACHED
+
+#20 [analytics] exporting to image
+#20 exporting layers done
+#20 exporting manifest sha256:219cc4108a55fda23c674608bfccdf6b0a63daa2c12ed577384afceba99f03e9 done
+#20 exporting config sha256:80ed714c34404f23663d0af112888eb92fd8a9a706d7eff18d3833b4c2ee4e03 done
+#20 exporting attestation manifest sha256:1d10c5e55557e24300b79ba427f6c644e30b2244709d4db933fa089b195254ee
+#20 ...
+
+#21 [frontend internal] load build context
+#21 transferring context: 135.35kB 0.0s done
+#21 DONE 0.1s
+
+#22 [api internal] load build context
+#22 transferring context: 322.00kB 0.1s done
+#22 DONE 0.1s
+
+#23 [api 3/5] COPY backend/package*.json ./
+#23 DONE 0.1s
+
+#24 [api 3/8] COPY package*.json ./
+#24 CACHED
+
+#25 [frontend 3/6] COPY package*.json ./
+#25 DONE 0.1s
+
+#20 [analytics] exporting to image
+#20 exporting attestation manifest sha256:1d10c5e55557e24300b79ba427f6c644e30b2244709d4db933fa089b195254ee 0.0s done
+#20 exporting manifest list sha256:3027d36be81df62c19fcd1d4892f00c5e7ca70e035844e6410da5c5991f8418e 0.0s done
+#20 naming to docker.io/library/insurecore-analytics:latest done
+#20 unpacking to docker.io/library/insurecore-analytics:latest 0.0s done
+#20 DONE 0.2s
+
+#26 [frontend 4/6] RUN npm ci
+#26 ...
+
+#27 [analytics] resolving provenance for metadata file
+#27 DONE 0.0s
+
+#28 [worker 4/5] RUN npm ci --omit=dev
+#28 ...
+
+#26 [frontend 4/6] RUN npm ci
+#26 5.373 npm warn deprecated recharts@2.15.4: 1.x and 2.x branches are no longer active. Bump to Recharts v3 to receive latest features and bugfixes. See https://github.com/recharts/recharts/wiki/3.0-migration-guide
+#26 ...
+
+#29 [api 4/8] RUN npm ci
+#29 ...
+
+#26 [frontend 4/6] RUN npm ci
+#26 55.51 
+#26 55.51 added 156 packages, and audited 157 packages in 55s
+#26 55.51 
+#26 55.51 31 packages are looking for funding
+#26 55.51   run `npm fund` for details
+#26 55.52 
+#26 55.52 found 0 vulnerabilities
+#26 55.52 npm notice
+#26 55.52 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+#26 55.52 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#26 55.52 npm notice To update run: npm install -g npm@12.2.3
+#26 55.52 npm notice
+#26 DONE 55.6s
+
+#30 [frontend 5/6] COPY . .
+#30 DONE 0.1s
+
+#29 [api 4/8] RUN npm ci
+#29 ...
+
+#31 [frontend 6/6] RUN npm run build
+#31 0.298 
+#31 0.298 > build
+#31 0.298 > next build
+#31 0.298 
+#31 0.632 ▲ Next.js 16.5.0 (Turbopack)
+#31 0.654 ✓ Running next.config took 20ms
+#31 0.680 
+#31 0.702   Creating an optimized production build ...
+#31 4.491 ✓ Compiled successfully in 3.8s
+#31 4.497   Running TypeScript ...
+#31 8.019   Finished TypeScript in 3.5s ...
+#31 8.022   Collecting page data using 4 workers ...
+#31 8.523   Generating static pages using 4 workers (0/3) ...
+#31 8.798 ✓ Generating static pages using 4 workers (3/3) in 275ms
+#31 8.808   Finalizing page optimization ...
+#31 8.830 
+#31 8.834 Route (app)
+#31 8.834 ┌ ○ /
+#31 8.834 └ ○ /_not-found
+#31 8.834 
+#31 8.834 
+#31 8.834 ○  (Static)  prerendered as static content
+#31 8.834 
+#31 DONE 8.9s
+
+#32 [frontend] exporting to image
+#32 exporting layers
+#32 ...
+
+#28 [worker 4/5] RUN npm ci --omit=dev
+#28 66.33 
+#28 66.33 added 111 packages, and audited 112 packages in 1m
+#28 66.33 
+#28 66.33 36 packages are looking for funding
+#28 66.33   run `npm fund` for details
+#28 66.33 
+#28 66.33 found 0 vulnerabilities
+#28 66.33 npm notice
+#28 66.33 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+#28 66.33 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#28 66.33 npm notice To update run: npm install -g npm@12.2.3
+#28 66.33 npm notice
+#28 DONE 66.4s
+
+#33 [worker 5/5] COPY workers/worker.mjs .
+#33 DONE 0.1s
+
+#34 [worker] exporting to image
+#34 exporting layers 1.6s done
+#34 exporting manifest sha256:44aeb32a5fb0a63175e76c789addb41ae7e40008a5bf24e5220e971a8526dbf2 0.0s done
+#34 exporting config sha256:b9bfaab71fb18212f5c4fa55a1e885a27680638e1db43dab630f78a72bb29b4b 0.0s done
+#34 exporting attestation manifest sha256:f8f7d7656998115154b6aa938c380acb78bc9f36354a97ab8ed74411ae1c6ed1 0.0s done
+#34 exporting manifest list sha256:03f17926b11cad777d98ec38d96a88c65b922e54f7c4bad37ae0656879fedab0 0.0s done
+#34 naming to docker.io/library/insurecore-worker:latest done
+#34 unpacking to docker.io/library/insurecore-worker:latest
+#34 ...
+
+#29 [api 4/8] RUN npm ci
+#29 68.28 
+#29 68.28 added 190 packages, and audited 191 packages in 1m
+#29 68.28 
+#29 68.28 52 packages are looking for funding
+#29 68.28   run `npm fund` for details
+#29 68.28 
+#29 68.28 found 0 vulnerabilities
+#29 68.29 npm notice
+#29 68.29 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+#29 68.29 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#29 68.29 npm notice To update run: npm install -g npm@12.2.3
+#29 68.29 npm notice
+#29 DONE 68.4s
+
+#35 [api 5/8] COPY tsconfig.json openapi.json ./
+#35 DONE 0.1s
+
+#36 [api 6/8] COPY src ./src
+#36 DONE 0.1s
+
+#37 [api 7/8] COPY scripts ./scripts
+#37 DONE 0.1s
+
+#34 [worker] exporting to image
+#34 unpacking to docker.io/library/insurecore-worker:latest 0.6s done
+#34 DONE 2.4s
+
+#38 [api 8/8] RUN npm run build
+#38 0.352 
+#38 0.352 > build
+#38 0.352 > tsc
+#38 0.352 
+#38 ...
+
+#39 [worker] resolving provenance for metadata file
+#39 DONE 0.0s
+
+#32 [frontend] exporting to image
+#32 ...
+
+#38 [api 8/8] RUN npm run build
+#38 DONE 2.7s
+
+#40 [api] exporting to image
+#40 exporting layers 5.0s done
+#40 exporting manifest sha256:9a7a6941544e053d97d9cc8ef8b20d326e8149aa6939131ad9bb5c1f0c2d6241 0.0s done
+#40 exporting config sha256:444b3a611fcfd1ad66a6ab717b1d8635124a2906661de0014ff52605420c2571 0.0s done
+#40 exporting attestation manifest sha256:feec82ee290c56ffaa6655000699d5cf50f44aa083c2127ee1d053806de6d8d4 0.0s done
+#40 exporting manifest list sha256:021b27635a12f690d18d9ef89c924330ee376d28fd064d158a88ca3b7f122b7b 0.0s done
+#40 naming to docker.io/library/insurecore-api:latest done
+#40 unpacking to docker.io/library/insurecore-api:latest
+#40 unpacking to docker.io/library/insurecore-api:latest 1.3s done
+#40 DONE 6.4s
+
+#41 [api] resolving provenance for metadata file
+#41 DONE 0.0s
+
+#32 [frontend] exporting to image
+#32 exporting layers 20.9s done
+#32 exporting manifest sha256:ea912db7adddd14d594daec24e925553e90559bddcc484b61365ee7c23a8ff82 0.0s done
+#32 exporting config sha256:eb685533c76ad4b05e7a7881393d872f0aea643821fead6663f794a9021bbc44 0.0s done
+#32 exporting attestation manifest sha256:1738906cf344fa65f4a6026cd00a99ec05c207702814666d5cdaa0c50c5f2c3e 0.0s done
+#32 exporting manifest list sha256:8c957f99daac99eab6d437422d4a49f0197642c8c13b192154e67d4c36894dcb
+#32 exporting manifest list sha256:8c957f99daac99eab6d437422d4a49f0197642c8c13b192154e67d4c36894dcb 0.0s done
+#32 naming to docker.io/library/insurecore-frontend:latest done
+#32 unpacking to docker.io/library/insurecore-frontend:latest
+#32 unpacking to docker.io/library/insurecore-frontend:latest 6.1s done
+#32 DONE 27.2s
+
+#42 [frontend] resolving provenance for metadata file
+#42 DONE 0.0s
+ Image insurecore-frontend Built 
+ Image insurecore-worker Built 
+ Image insurecore-analytics Built 
+ Image insurecore-api Built 

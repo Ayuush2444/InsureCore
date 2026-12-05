@@ -1,0 +1,3 @@
+# Testing strategy
+
+Python pytest covers date boundaries, deductible boundaries, exclusions, currency rounding, unknown rules and analytics using HTTPX. Supertest exercises Express with a fresh PostgreSQL database and the running FastAPI service. Vitest scenarios include request validation, role and record denials, token rotation, concurrent issuance, duplicate claim submission, document verification, concurrent approval, settlement replay, webhook authentication and audit immutability. Playwright runs against the seeded local stack and captures normal portal interactions on desktop and mobile.

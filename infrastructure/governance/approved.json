@@ -1,0 +1,1 @@
+{"issue":"IC-101","version":"1.0.0","decision":"approved","changes":["rating","eligibility","migration"],"reviewers":{"rating":"reviewer-risk","eligibility":"reviewer-policy","migration":"reviewer-data","release":"reviewer-release"},"migrationChecks":["constraints","rollback","indexes"],"releaseTag":"v1.0.0"}

@@ -1,0 +1,11 @@
+worker-1  | {"event":"sandbox_delivery","jobId":"8afd98e7-6b03-413e-acd0-7f82e47f1ecf"}
+worker-1  | {"event":"sandbox_delivery","jobId":"a6db5be5-7be4-464d-adba-415033defc48"}
+worker-1  | {"event":"redis_unavailable"}
+worker-1  | {"event":"redis_unavailable"}
+worker-1  | {"event":"redis_unavailable"}
+worker-1  | {"event":"sandbox_retry","jobId":"b6bad572-4b95-46dc-b802-dd74eca3d525","attempt":1}
+worker-1  | {"event":"redis_unavailable"}
+worker-1  | {"event":"sandbox_retry","jobId":"b6bad572-4b95-46dc-b802-dd74eca3d525","attempt":2}
+worker-1  | {"event":"redis_unavailable"}
+worker-1  | {"event":"sandbox_retry","jobId":"b6bad572-4b95-46dc-b802-dd74eca3d525","attempt":3}
+worker-1  | {"event":"sandbox_delivery","jobId":"b6bad572-4b95-46dc-b802-dd74eca3d525"}

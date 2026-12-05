@@ -1,0 +1,15 @@
+{
+  skip_install_trust
+}
+
+https://localhost {
+  tls internal
+  @api path /api/* /openapi.json /docs /docs/* /ready
+  handle @api {
+    reverse_proxy api:4000
+  }
+  handle {
+    reverse_proxy frontend:3000
+  }
+}
+

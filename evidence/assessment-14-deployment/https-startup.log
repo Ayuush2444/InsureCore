@@ -1,0 +1,257 @@
+ Image insurecore-analytics Building 
+ Image insurecore-api Building 
+ Image insurecore-worker Building 
+ Image insurecore-frontend Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.94kB done
+#1 DONE 0.0s
+
+#2 [worker internal] load build definition from Dockerfile
+#2 transferring dockerfile: 186B 0.0s done
+#2 DONE 0.0s
+
+#3 [analytics internal] load build definition from Dockerfile
+#3 transferring dockerfile: 252B 0.0s done
+#3 DONE 0.0s
+
+#4 [api internal] load build definition from Dockerfile
+#4 transferring dockerfile: 236B 0.0s done
+#4 DONE 0.0s
+
+#5 [frontend internal] load build definition from Dockerfile
+#5 transferring dockerfile: 192B done
+#5 DONE 0.0s
+
+#6 [frontend internal] load metadata for docker.io/library/node:22-alpine
+#6 ...
+
+#7 [auth] library/node:pull token for registry-1.docker.io
+#7 DONE 0.0s
+
+#8 [auth] library/python:pull token for registry-1.docker.io
+#8 DONE 0.0s
+
+#9 [analytics internal] load metadata for docker.io/library/python:3.12-slim
+#9 DONE 1.6s
+
+#6 [api internal] load metadata for docker.io/library/node:22-alpine
+#6 DONE 1.5s
+
+#10 [analytics internal] load .dockerignore
+#10 transferring context: 133B 0.0s done
+#10 DONE 0.0s
+
+#11 [api internal] load .dockerignore
+#11 transferring context: 63B 0.0s done
+#11 DONE 0.0s
+
+#12 [frontend internal] load .dockerignore
+#12 transferring context: 90B done
+#12 DONE 0.0s
+
+#13 [analytics internal] load build context
+#13 transferring context: 265B done
+#13 DONE 0.0s
+
+#14 [worker internal] load build context
+#14 transferring context: 180B done
+#14 DONE 0.0s
+
+#15 [analytics 1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#15 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#15 DONE 0.0s
+
+#16 [analytics 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#16 CACHED
+
+#17 [analytics 3/5] COPY requirements.txt .
+#17 CACHED
+
+#18 [analytics 2/5] WORKDIR /app
+#18 CACHED
+
+#19 [analytics 5/5] COPY analytics-service/ .
+#19 CACHED
+
+#20 [worker 1/5] FROM docker.io/library/node:22-alpine@sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694
+#20 resolve docker.io/library/node:22-alpine@sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694 0.0s done
+#20 DONE 0.0s
+
+#21 [worker 4/5] RUN npm ci --omit=dev
+#21 CACHED
+
+#22 [worker 2/5] WORKDIR /app
+#22 CACHED
+
+#23 [worker 3/5] COPY backend/package*.json ./
+#23 CACHED
+
+#24 [worker 5/5] COPY workers/worker.mjs .
+#24 CACHED
+
+#25 [api internal] load build context
+#25 transferring context: 463B 0.0s done
+#25 DONE 0.0s
+
+#26 [worker] exporting to image
+#26 exporting layers done
+#26 exporting manifest sha256:44aeb32a5fb0a63175e76c789addb41ae7e40008a5bf24e5220e971a8526dbf2
+#26 ...
+
+#27 [api 4/8] RUN npm ci
+#27 CACHED
+
+#28 [api 5/8] COPY tsconfig.json openapi.json ./
+#28 CACHED
+
+#29 [api 7/8] COPY scripts ./scripts
+#29 CACHED
+
+#30 [api 3/8] COPY package*.json ./
+#30 CACHED
+
+#31 [api 6/8] COPY src ./src
+#31 CACHED
+
+#32 [api 8/8] RUN npm run build
+#32 CACHED
+
+#33 [frontend internal] load build context
+#33 transferring context: 39.73kB 0.0s done
+#33 DONE 0.1s
+
+#34 [frontend 3/6] COPY package*.json ./
+#34 CACHED
+
+#22 [frontend 2/5] WORKDIR /app
+#22 CACHED
+
+#35 [frontend 4/6] RUN npm ci
+#35 CACHED
+
+#26 [worker] exporting to image
+#26 exporting manifest sha256:44aeb32a5fb0a63175e76c789addb41ae7e40008a5bf24e5220e971a8526dbf2 done
+#26 exporting config sha256:b9bfaab71fb18212f5c4fa55a1e885a27680638e1db43dab630f78a72bb29b4b done
+#26 exporting attestation manifest sha256:5e832114cb4cac4b2fcf3bcb2e9524eab8ca32b3f64308b5e19fcde0cceedf3c 0.1s done
+#26 exporting manifest list sha256:703ffc034b1642b59ff134afe1eb75e80eb95dfd6dd8df53f2d65cc54a5c8c73
+#26 exporting manifest list sha256:703ffc034b1642b59ff134afe1eb75e80eb95dfd6dd8df53f2d65cc54a5c8c73 0.0s done
+#26 naming to docker.io/library/insurecore-worker:latest done
+#26 unpacking to docker.io/library/insurecore-worker:latest 0.0s done
+#26 DONE 0.2s
+
+#36 [frontend 5/6] COPY . .
+#36 DONE 0.1s
+
+#37 [analytics] exporting to image
+#37 exporting layers done
+#37 exporting manifest sha256:219cc4108a55fda23c674608bfccdf6b0a63daa2c12ed577384afceba99f03e9 done
+#37 exporting config sha256:80ed714c34404f23663d0af112888eb92fd8a9a706d7eff18d3833b4c2ee4e03 done
+#37 exporting attestation manifest sha256:3b74f2e0ca156a3f4b874551126cd5f64ccfe39b01814b42b70e0225ef9bb450 0.0s done
+#37 exporting manifest list sha256:4571e2aa29cf21e80df09c61169a43f50ed2756b7acd172874278f444d201812 0.0s done
+#37 naming to docker.io/library/insurecore-analytics:latest 0.0s done
+#37 unpacking to docker.io/library/insurecore-analytics:latest 0.0s done
+#37 DONE 0.2s
+
+#38 [api] exporting to image
+#38 exporting layers done
+#38 exporting manifest sha256:9a7a6941544e053d97d9cc8ef8b20d326e8149aa6939131ad9bb5c1f0c2d6241 done
+#38 exporting config sha256:444b3a611fcfd1ad66a6ab717b1d8635124a2906661de0014ff52605420c2571 0.0s done
+#38 exporting attestation manifest sha256:cf8a3d204a481dabc950db02c4dfa1d0cce7082bc46d7099b918ec96f06a76bd 0.0s done
+#38 exporting manifest list sha256:425bec778c0819ad4495e9cd57907a4c8b73b5eb36c87c95ff18b3b016272aae 0.0s done
+#38 naming to docker.io/library/insurecore-api:latest 0.0s done
+#38 unpacking to docker.io/library/insurecore-api:latest 0.0s done
+#38 DONE 0.2s
+
+#39 [frontend 6/6] RUN npm run build
+#39 ...
+
+#40 [worker] resolving provenance for metadata file
+#40 DONE 0.1s
+
+#41 [analytics] resolving provenance for metadata file
+#41 DONE 0.1s
+
+#42 [api] resolving provenance for metadata file
+#42 DONE 0.0s
+
+#39 [frontend 6/6] RUN npm run build
+#39 0.520 
+#39 0.520 > build
+#39 0.520 > next build
+#39 0.520 
+#39 1.096 ▲ Next.js 16.5.0 (Turbopack)
+#39 1.126 ✓ Running next.config took 28ms
+#39 1.157 
+#39 1.186   Creating an optimized production build ...
+#39 5.652 ✓ Compiled successfully in 4.5s
+#39 5.657   Running TypeScript ...
+#39 10.35   Finished TypeScript in 4.7s ...
+#39 10.35   Collecting page data using 4 workers ...
+#39 10.86   Generating static pages using 4 workers (0/3) ...
+#39 11.19 ✓ Generating static pages using 4 workers (3/3) in 332ms
+#39 11.20   Finalizing page optimization ...
+#39 11.22 
+#39 11.22 Route (app)
+#39 11.22 ┌ ○ /
+#39 11.22 └ ○ /_not-found
+#39 11.22 
+#39 11.22 
+#39 11.23 ○  (Static)  prerendered as static content
+#39 11.23 
+#39 DONE 11.3s
+
+#43 [frontend] exporting to image
+#43 exporting layers
+#43 exporting layers 1.4s done
+#43 exporting manifest sha256:38700c322ca7aa51decd6507f6a50f514f2d8e6d758af5320e38d75d1aba967f 0.0s done
+#43 exporting config sha256:95a2fe3a0682c360dc9e5eaaba6ccf1c9d21a074743321c72285271cdab0e4b0 0.0s done
+#43 exporting attestation manifest sha256:bbcf3458ebeedbd8413f6c75ebfdad3efafde65091bcf7b2c9c841ceca78a85e 0.0s done
+#43 exporting manifest list sha256:81b529d1e897c2c81c971c1696df6cdb29746e0bb589d92a873df3a2b5a30c74 0.0s done
+#43 naming to docker.io/library/insurecore-frontend:latest done
+#43 unpacking to docker.io/library/insurecore-frontend:latest
+#43 unpacking to docker.io/library/insurecore-frontend:latest 0.3s done
+#43 DONE 1.9s
+
+#44 [frontend] resolving provenance for metadata file
+#44 DONE 0.0s
+ Image insurecore-analytics Built 
+ Image insurecore-api Built 
+ Image insurecore-frontend Built 
+ Image insurecore-worker Built 
+ Container insurecore-redis-1 Running 
+ Container insurecore-analytics-1 Running 
+ Container insurecore-api-1 Running 
+ Container insurecore-worker-1 Running 
+ Container insurecore-postgres-1 Running 
+ Container insurecore-frontend-1 Recreate 
+ Container insurecore-frontend-1 Recreated 
+ Container insurecore-proxy-1 Creating 
+ Container insurecore-proxy-1 Created 
+ Container insurecore-redis-1 Waiting 
+ Container insurecore-analytics-1 Waiting 
+ Container insurecore-postgres-1 Waiting 
+ Container insurecore-redis-1 Healthy 
+ Container insurecore-analytics-1 Healthy 
+ Container insurecore-postgres-1 Healthy 
+ Container insurecore-api-1 Waiting 
+ Container insurecore-api-1 Healthy 
+ Container insurecore-frontend-1 Starting 
+ Container insurecore-frontend-1 Started 
+ Container insurecore-frontend-1 Waiting 
+ Container insurecore-frontend-1 Healthy 
+ Container insurecore-proxy-1 Starting 
+ Container insurecore-proxy-1 Started 
+ Container insurecore-redis-1 Waiting 
+ Container insurecore-analytics-1 Waiting 
+ Container insurecore-api-1 Waiting 
+ Container insurecore-worker-1 Waiting 
+ Container insurecore-frontend-1 Waiting 
+ Container insurecore-proxy-1 Waiting 
+ Container insurecore-postgres-1 Waiting 
+ Container insurecore-redis-1 Healthy 
+ Container insurecore-worker-1 Healthy 
+ Container insurecore-api-1 Healthy 
+ Container insurecore-frontend-1 Healthy 
+ Container insurecore-postgres-1 Healthy 
+ Container insurecore-analytics-1 Healthy 
+ Container insurecore-proxy-1 Healthy 

@@ -1,0 +1,57 @@
+
+> test:e2e
+> playwright test
+
+
+Running 10 tests using 1 worker
+
+(node:22288) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 test\portal.spec.ts:16:3 › policyholder workspace loads live data (1.1s)
+  ok  2 test\portal.spec.ts:16:3 › agent workspace loads live data (517ms)
+  ok  3 test\portal.spec.ts:16:3 › underwriter workspace loads live data (452ms)
+  ok  4 test\portal.spec.ts:16:3 › claims workspace loads live data (447ms)
+  ok  5 test\portal.spec.ts:16:3 › finance workspace loads live data (603ms)
+  ok  6 test\portal.spec.ts:16:3 › admin workspace loads live data (688ms)
+  ok  7 test\portal.spec.ts:26:1 › register, request quote, and issue policy (1.7s)
+  ok  8 test\portal.spec.ts:56:1 › mobile dashboard navigation (623ms)
+  ok  9 test\portal.spec.ts:66:1 › submit supporting evidence and verify its download (1.3s)
+  x  10 test\portal.spec.ts:95:1 › renders the Express Swagger contract (5.8s)
+
+
+  1) test\portal.spec.ts:95:1 › renders the Express Swagger contract ───────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('InsureCore API', { exact: true })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('InsureCore API', { exact: true }) with timeout 5000ms
+      - waiting for getByText('InsureCore API', { exact: true })
+
+
+       95 | test("renders the Express Swagger contract",async({page})=>{
+       96 |   await page.goto("http://localhost:12412/docs/");
+    >  97 |   await expect(page.getByText("InsureCore API",{exact:true})).toBeVisible();
+          |                                                               ^
+       98 |   await page.screenshot({path:"../evidence/assessment-13-api-documentation/swagger.png",fullPage:true});
+       99 | });
+      100 |
+        at D:\Ayush\Assessment 12\InsureCore\frontend\test\portal.spec.ts:97:63
+
+    Error Context: ..\evidence\assessment-01-frontend\browser-results\portal-renders-the-Express-Swagger-contract\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\evidence\assessment-01-frontend\browser-results\portal-renders-the-Express-Swagger-contract\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\evidence\assessment-01-frontend\browser-results\portal-renders-the-Express-Swagger-contract\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    test\portal.spec.ts:95:1 › renders the Express Swagger contract ────────────────────────────────
+  9 passed (14.7s)

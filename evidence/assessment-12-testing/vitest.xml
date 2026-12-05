@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="13" failures="0" errors="0" time="1.6482914">
+    <testsuite name="test/api.test.ts" timestamp="2026-12-05T11:42:21.558Z" hostname="Anuj" tests="13" failures="0" errors="0" skipped="0" time="1.6482914">
+        <testcase classname="test/api.test.ts" name="InsureCore API with PostgreSQL &gt; requires authentication and rejects cross-role administrative reads" time="0.0114293">
+            <system-out>
+{&quot;requestId&quot;:&quot;0f327813-5f10-4c98-8a6e-51276099bd41&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;status&quot;:401,&quot;durationMs&quot;:1}
+
+{&quot;requestId&quot;:&quot;b6e33e23-2665-491c-89b2-d1384257db0f&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;status&quot;:403,&quot;durationMs&quot;:3}
+
+{&quot;requestId&quot;:&quot;fa103c8e-85f8-4fd4-b8cf-6e6e07913652&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;status&quot;:401,&quot;durationMs&quot;:0}
+
+            </system-out>
+        </testcase>
+        <testcase classname="test/api.test.ts" name="InsureCore API with PostgreSQL &gt; validates quotes and paginates products" time="0.0149562">
+            <system-out>
+{&quot;requestId&quot;:&quot;b71fd08b-56cf-42de-aeb0-a413bbc376ce&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:422,&quot;durationMs&quot;:3}
+
+{&quot;requestId&quot;:&quot;e9d1e1ae-b8e9-4214-b89a-269a54a054ba&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:5}
+
+            </system-out>
+        </testcase>
+        <testcase classname="test/api.test.ts" name="InsureCore API with PostgreSQL &gt; rotates refresh tokens and revokes old tokens" time="0.0760515">
+            <system-out>
+{&quot;requestId&quot;:&quot;78afb9f1-2030-453f-b538-aecfe4532d46&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:43}
+
+{&quot;requestId&quot;:&quot;864a050c-ce33-45cd-928f-b731bc6ffe7a&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:7}
+
+{&quot;requestId&quot;:&quot;eabfd3d2-2996-4da5-a1fa-faefb15b5eaf&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:401,&quot;durationMs&quot;:2}
+
+{&quot;requestId&quot;:&quot;73188ace-7c48-4d01-8f6f-44b3eb69f714&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;status&quot;:401,&quot;durationMs&quot;:1}
+
+{&quot;requestId&quot;:&quot;da8e225d-67d0-471a-94e4-efdefb808aa3&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:2}
+
+{&quot;requestId&quot;:&quot;28ef56e8-2047-49e7-a7cf-e0d754ce6597&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:204,&quot;durationMs&quot;:4}
+
+{&quot;requestId&quot;:&quot;611e4cff-da91-4c29-9e9c-9ca841b50501&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;status&quot;:401,&quot;durationMs&quot;:2}
+
+            </system-out>
+        </testcase>
+        <testcase classname="test/api.test.ts" name="InsureCore API with PostgreSQL &gt; prevents duplicate issuance while allowing retry after sandbox failure" time="0.1765813">
+            <system-out>
+{&quot;requestId&quot;:&quot;72706d3f-3eaa-40cd-aa2e-10eb6f46d2e7&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:57}
+
+{&quot;requestId&quot;:&quot;8d985f88-5f24-4dbd-9563-04bb2a8b97ab&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:404,&quot;durationMs&quot;:17}
+
+{&quot;requestId&quot;:&quot;1a5c8030-d0c0-4750-9a88-972c6950b85c&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:17}
+
+{&quot;requestId&quot;:&quot;b0220d8a-d9ef-42fa-8ebe-3431c62f24c4&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:74}
+
+{&quot;requestId&quot;:&quot;448d41bd-7d95-4ffe-ae39-714da27bf4f1&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:409,&quot;durationMs&quot;:75}
+
+            </system-out>
+        </testcase>
+        <testcase classname="test/api.test.ts" name="InsureCore API with PostgreSQL &gt; enforces date eligibility and duplicate claim constraints" time="0.1515924">
+            <system-out>
+{&quot;requestId&quot;:&quot;10c75900-afbb-4933-afac-9ef771e90045&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:26}
+
+{&quot;requestId&quot;:&quot;69160c58-c2ec-4f4e-8735-bac5aedb7482&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:28}
+
+{&quot;requestId&quot;:&quot;6a72f945-e8ac-4b30-a79f-e4e274204296&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:422,&quot;durationMs&quot;:7}
+
+{&quot;requestId&quot;:&quot;1f4d244b-d4f8-4efc-ae89-71ac201db14c&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:18}
+
+{&quot;requestId&quot;:&quot;6b04db78-94a2-4e00-be34-cc8931920a0c&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:409,&quot;durationMs&quot;:20}
+
+{&quot;requestId&quot;:&quot;f2667244-07f8-43f2-afc9-47772ce3f82e&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:46}
+
+{&quot;requestId&quot;:&quot;f3551957-9e4d-49fd-947e-21bfa49e4054&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:4}
+
+{&quot;requestId&quot;:&quot;2726c27c-affc-4171-aced-46c3a53c7259&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:409,&quot;durationMs&quot;:4}
+
+            </system-out>
+        </testcase>
+        <testcase classname="test/api.test.ts" name="InsureCore API with PostgreSQL &gt; enforces document ownership, stops double approvals and pays once" time="0.2903718">
+            <system-out>
+{&quot;requestId&quot;:&quot;e0a152e2-1a41-46dd-9e61-829aa0136175&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:27}
+
+{&quot;requestId&quot;:&quot;995c5bf1-d97c-460a-8bdc-4cac8f934852&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:12}
+
+{&quot;requestId&quot;:&quot;27ff32c8-4dac-43cf-b340-1fe08309e50e&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:13}
+
+{&quot;requestId&quot;:&quot;d5009728-90ec-4ba0-918b-6348adf92ee7&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:53}
+
+{&quot;requestId&quot;:&quot;dba05c8a-9a9b-42e3-87ca-61588ebaba79&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;status&quot;:404,&quot;durationMs&quot;:3}
+
+{&quot;requestId&quot;:&quot;092773f0-0099-4976-a568-df4f7fcd6318&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;status&quot;:404,&quot;durationMs&quot;:2}
+
+{&quot;requestId&quot;:&quot;4b177c10-b19b-4b48-bf1a-ea7a02172dff&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:5}
+
+{&quot;requestId&quot;:&quot;acdb9929-f33b-49bb-a242-23244c8ee586&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:4}
+
+{&quot;requestId&quot;:&quot;e1caa864-f0ce-4c50-8258-12df9403e45b&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:11}
+
+{&quot;requestId&quot;:&quot;3b1690c4-630a-4c7a-a7df-c64f8dd94189&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:20}
+
+{&quot;requestId&quot;:&quot;0cbd4392-e92f-49dc-ab9d-c1b49d97cc8c&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:422,&quot;durationMs&quot;:6}
+
+{&quot;requestId&quot;:&quot;51a0b933-7613-4bda-9963-3c330cd3cd5d&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:9}
+
+{&quot;requestId&quot;:&quot;a3ac2fa9-b7d5-4ff1-8b24-cbb71a2a9f22&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:15}
+
+{&quot;requestId&quot;:&quot;822a7ac5-7d5d-42d3-88a9-0f6024d8ef6c&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:409,&quot;durationMs&quot;:15}
+
+{&quot;requestId&quot;:&quot;fa80a8fe-06ab-46ba-a935-8926293ffd86&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:13}
+
+{&quot;requestId&quot;:&quot;9311147f-134e-4dc0-bc9e-643d94d5b697&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:11}
+
+{&quot;requestId&quot;:&quot;e678dd94-3e48-421a-8ae0-5296cbd6c764&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:22}
+
+{&quot;requestId&quot;:&quot;1bebf74f-cc99-43d2-aa08-60c3b3c124c3&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:24}
+
+{&quot;requestId&quot;:&quot;335532b9-5395-4022-a8f6-796ee86e8e92&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:409,&quot;durationMs&quot;:5}
+
+            </system-out>
+        </testcase>
+        <testcase classname="test/api.test.ts" name="InsureCore API with PostgreSQL &gt; rejects unsigned webhooks and deduplicates signed events" time="0.0117846">
+            <system-out>
+{&quot;requestId&quot;:&quot;d2a85dd2-0d9a-46ac-ab39-d6c5f10e17e8&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:401,&quot;durationMs&quot;:0}
+
+{&quot;requestId&quot;:&quot;8e524f5c-dbd1-43f1-a5d9-1a77b9bd6cd9&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:4}
+
+{&quot;requestId&quot;:&quot;882b829d-4b6f-4940-bc26-bf3a2d8e6bf8&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:2}
+
+            </system-out>
+        </testcase>
+        <testcase classname="test/api.test.ts" name="InsureCore API with PostgreSQL &gt; database prevents audit history changes" time="0.010391">
+        </testcase>
+        <testcase classname="test/api.test.ts" name="InsureCore API with PostgreSQL &gt; supports underwriting to policy issuance across roles" time="0.1194826">
+            <system-out>
+{&quot;requestId&quot;:&quot;53f37a66-4f39-4a85-b9d1-eb86c76e31b7&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:38}
+
+{&quot;requestId&quot;:&quot;88a02164-a309-4dbc-a3e4-c00fc366cde0&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:30}
+
+{&quot;requestId&quot;:&quot;6948f5a4-5181-41d7-a701-58c528718923&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:409,&quot;durationMs&quot;:6}
+
+{&quot;requestId&quot;:&quot;7ec75b68-674d-4611-bd49-1c2e566dcd8e&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:20}
+
+{&quot;requestId&quot;:&quot;e6cc0a31-f4e6-41e6-802a-d37d9f39cc9a&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:15}
+
+            </system-out>
+        </testcase>
+        <testcase classname="test/api.test.ts" name="InsureCore API with PostgreSQL &gt; records rejection and a separate appeal decision" time="0.1579105">
+            <system-out>
+{&quot;requestId&quot;:&quot;05b92d43-954b-4855-87c6-e4de8144920f&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:39}
+
+{&quot;requestId&quot;:&quot;cc8fce43-e75a-4fd6-8284-b6e6e8ffb589&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:12}
+
+{&quot;requestId&quot;:&quot;245561e5-93ce-44d1-b1ca-bf6a81cfb3cc&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:14}
+
+{&quot;requestId&quot;:&quot;9fb983c8-195d-465e-96df-c689ef6ba37e&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:10}
+
+{&quot;requestId&quot;:&quot;6b98c30b-8be7-4275-8a79-dc92d29513fa&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:12}
+
+{&quot;requestId&quot;:&quot;d416aab8-9094-4c79-82d3-7d4db81c6fde&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:11}
+
+{&quot;requestId&quot;:&quot;fc195845-6d28-440e-bac2-918c45e5ed4b&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:12}
+
+{&quot;requestId&quot;:&quot;6da152d2-f252-4540-a054-3e9f86991f7a&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:10}
+
+{&quot;requestId&quot;:&quot;8337773b-e3e3-4b3d-8c0d-122c8f7508d0&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:11}
+
+{&quot;requestId&quot;:&quot;87842f54-0511-4cce-a07b-d7533d222b81&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:409,&quot;durationMs&quot;:6}
+
+            </system-out>
+        </testcase>
+        <testcase classname="test/api.test.ts" name="InsureCore API with PostgreSQL &gt; lets assigned agents rate quotes without giving unrelated users access" time="0.1355792">
+            <system-out>
+{&quot;requestId&quot;:&quot;ec6dcad1-2a2a-4cd0-8960-8fbf7e0d809b&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:38}
+
+{&quot;requestId&quot;:&quot;837e5483-7a92-4dc7-be76-eb628756ffff&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:41}
+
+{&quot;requestId&quot;:&quot;7c077a52-984b-46d7-a6bc-69200323195c&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:27}
+
+{&quot;requestId&quot;:&quot;54dc670e-3bab-4f70-bd31-528d32ba7b8f&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:14}
+
+{&quot;requestId&quot;:&quot;a2e14a08-b589-48f0-8464-c08211054777&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:6}
+
+            </system-out>
+        </testcase>
+        <testcase classname="test/api.test.ts" name="InsureCore API with PostgreSQL &gt; changes a user&apos;s role and revokes their previous session" time="0.0605897">
+            <system-out>
+{&quot;requestId&quot;:&quot;064a65df-748b-4680-8e03-bf55e89a0b6e&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:35}
+
+{&quot;requestId&quot;:&quot;93aca952-3fee-406d-8088-ac75f5c2acc2&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:2}
+
+{&quot;requestId&quot;:&quot;2e31f5dc-cfa2-487a-9f7d-75ddcb5559d0&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:403,&quot;durationMs&quot;:4}
+
+{&quot;requestId&quot;:&quot;35f2770c-b28d-4f70-b1c1-333b7f958adf&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:8}
+
+{&quot;requestId&quot;:&quot;799206ea-4749-49be-b5e5-985c0485b3d4&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;status&quot;:401,&quot;durationMs&quot;:1}
+
+            </system-out>
+        </testcase>
+        <testcase classname="test/api.test.ts" name="InsureCore API with PostgreSQL &gt; applies endorsements and guards out-of-window renewals" time="0.1119143">
+            <system-out>
+{&quot;requestId&quot;:&quot;b5552c14-88d7-458c-953d-09215fd912e5&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:25}
+
+{&quot;requestId&quot;:&quot;50cb7939-6de5-4e9c-bdb4-944743b9a0dc&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:12}
+
+{&quot;requestId&quot;:&quot;c3a18504-dc56-44f9-9038-eeb853f20191&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:201,&quot;durationMs&quot;:19}
+
+{&quot;requestId&quot;:&quot;23a1059a-5c98-472b-ae72-caafbb38b8e8&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:403,&quot;durationMs&quot;:5}
+
+{&quot;requestId&quot;:&quot;fb29388f-6ff7-4472-b47a-3adc9b1c8d80&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:8}
+
+{&quot;requestId&quot;:&quot;1b95aaa0-7a30-43f2-8c20-6a17e38c1b65&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:409,&quot;durationMs&quot;:4}
+
+{&quot;requestId&quot;:&quot;c03a223e-ae29-4700-9abd-0c9cc5f6e951&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:409,&quot;durationMs&quot;:5}
+
+{&quot;requestId&quot;:&quot;e8e95b0e-3dd2-4903-804a-a4403d103f18&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:9}
+
+{&quot;requestId&quot;:&quot;28230856-3b8c-4242-aef6-10399982db88&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;status&quot;:409,&quot;durationMs&quot;:5}
+
+            </system-out>
+        </testcase>
+    </testsuite>
+</testsuites>

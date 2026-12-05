@@ -1,0 +1,8 @@
+{
+  "loyalty": true,
+  "base": "100.00",
+  "limit": "1000.00",
+  "deductible": "100.00",
+  "risk": "standard",
+  "version": "2026.1"
+}

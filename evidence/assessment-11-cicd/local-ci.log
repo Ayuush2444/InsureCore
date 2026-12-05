@@ -1,0 +1,345 @@
+{
+  "issue": "IC-101",
+  "version": "1.0.0",
+  "accepted": true,
+  "problems": []
+}
+
+> build
+> tsc
+
+
+> build
+> next build
+
+▲ Next.js 16.5.0 (Turbopack)
+✓ Running next.config took 21ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1731ms
+  Running TypeScript ...
+  Finished TypeScript in 3.3s ...
+  Collecting page data using 4 workers ...
+  Generating static pages using 4 workers (0/3) ...
+✓ Generating static pages using 4 workers (3/3) in 206ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+└ ○ /_not-found
+
+
+○  (Static)  prerendered as static content
+
+......................                                                   [100%]
+============================== warnings summary ===============================
+.venv\Lib\site-packages\starlette\testclient.py:37
+  D:\Ayush\Assessment 12\InsureCore\.venv\Lib\site-packages\starlette\testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: D:\Ayush\Assessment 12\InsureCore\evidence\assessment-05-premium-engine\pytest.xml -
+22 passed, 1 warning in 0.47s
+Applied 001_core.sql
+Seeded synthetic accounts, 50 customers, 10 products and sample workflows
+
+> test
+> vitest run --reporter=default --reporter=junit --outputFile.junit=D:\Ayush\Assessment 12\InsureCore\evidence/assessment-12-testing/vitest.xml
+
+
+ RUN  v5.1.2 D:/Ayush/Assessment 12/InsureCore/backend
+
+stdout | test/api.test.ts
+{"requestId":"d26edb5f-acae-4dc8-a8c2-d30eab24a5ca","method":"POST","status":200,"durationMs":521}
+
+stdout | test/api.test.ts
+{"requestId":"ecad1732-d712-49c1-a96e-9253e219d4dd","method":"POST","status":201,"durationMs":560}
+
+stdout | test/api.test.ts
+{"requestId":"7bcd2a9b-8d8f-4a4b-956c-6627aca1fa7c","method":"POST","status":200,"durationMs":535}
+
+stdout | test/api.test.ts
+{"requestId":"28db760c-b04e-4c1a-b717-a6f40e8d1c67","method":"POST","status":200,"durationMs":530}
+
+stdout | test/api.test.ts
+{"requestId":"6edfcca6-900e-48b8-a28c-8684cb4e5ba4","method":"POST","status":201,"durationMs":540}
+
+stdout | test/api.test.ts
+{"requestId":"c9f8409d-c5c8-4d71-80a8-e1b7dfcae5ad","method":"GET","status":200,"durationMs":85}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > requires authentication and rejects cross-role administrative reads
+{"requestId":"6e576d85-0736-4f5e-9076-5339d366460d","method":"GET","status":401,"durationMs":1}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > requires authentication and rejects cross-role administrative reads
+{"requestId":"af1fd5d4-0e9a-410b-8445-b00f1931c162","method":"GET","status":403,"durationMs":3}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > requires authentication and rejects cross-role administrative reads
+{"requestId":"84d6ebaa-a146-4c9e-a9eb-3c2d5308ff59","method":"GET","status":401,"durationMs":1}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > validates quotes and paginates products
+{"requestId":"396622c6-83ee-4037-9c53-1520866c2fd7","method":"POST","status":422,"durationMs":4}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > validates quotes and paginates products
+{"requestId":"0567d57e-1d96-4184-80c2-f07c0eb99734","method":"GET","status":200,"durationMs":6}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > rotates refresh tokens and revokes old tokens
+{"requestId":"e99a9253-eb56-4610-94b9-2304af816d13","method":"POST","status":200,"durationMs":55}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > rotates refresh tokens and revokes old tokens
+{"requestId":"deeb5207-60e4-4f62-8fb3-3d96d5132b7c","method":"POST","status":200,"durationMs":10}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > rotates refresh tokens and revokes old tokens
+{"requestId":"dcb6dbfe-ad23-46e9-8237-d5c35099f638","method":"POST","status":401,"durationMs":4}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > rotates refresh tokens and revokes old tokens
+{"requestId":"8dcc3633-bb1d-414a-9a11-f881548bfb0d","method":"GET","status":401,"durationMs":2}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > rotates refresh tokens and revokes old tokens
+{"requestId":"0e571589-8e96-4501-82f4-8331df9b9240","method":"GET","status":200,"durationMs":3}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > rotates refresh tokens and revokes old tokens
+{"requestId":"7a7c80df-f366-45d7-8b70-e90fde515967","method":"POST","status":204,"durationMs":7}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > rotates refresh tokens and revokes old tokens
+{"requestId":"7d33d7a9-8f80-4d53-92b8-c2c016894621","method":"GET","status":401,"durationMs":3}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > prevents duplicate issuance while allowing retry after sandbox failure
+{"requestId":"e54fcfd4-1ee7-43e9-9b61-90e4cf1dc4ca","method":"POST","status":201,"durationMs":70}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > prevents duplicate issuance while allowing retry after sandbox failure
+{"requestId":"d00bc770-6a73-49cd-bc55-4bfffe1a2a28","method":"POST","status":404,"durationMs":26}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > prevents duplicate issuance while allowing retry after sandbox failure
+{"requestId":"f0eb096f-fdf5-47fe-86c3-70c2a1332607","method":"POST","status":200,"durationMs":34}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > prevents duplicate issuance while allowing retry after sandbox failure
+{"requestId":"a4de6fe2-30bd-407b-94d6-d1228e89470f","method":"POST","status":200,"durationMs":149}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > prevents duplicate issuance while allowing retry after sandbox failure
+{"requestId":"fa945935-a99e-4d7f-ae6c-e91e15ecf2e0","method":"POST","status":409,"durationMs":150}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces date eligibility and duplicate claim constraints
+{"requestId":"ce5b0835-eff2-45b1-b116-5f45e1db1c45","method":"POST","status":201,"durationMs":49}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces date eligibility and duplicate claim constraints
+{"requestId":"0ccabb9a-0126-47da-9700-29b895a4f4eb","method":"POST","status":200,"durationMs":52}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces date eligibility and duplicate claim constraints
+{"requestId":"d810d736-72cb-4694-b268-cabf4b9039ca","method":"POST","status":422,"durationMs":12}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces date eligibility and duplicate claim constraints
+{"requestId":"10e1586d-7c9c-4c2e-92aa-8476e05b1741","method":"POST","status":201,"durationMs":34}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces date eligibility and duplicate claim constraints
+{"requestId":"cf145f1a-6064-431e-af0f-f2c299b89823","method":"POST","status":409,"durationMs":36}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces date eligibility and duplicate claim constraints
+{"requestId":"9f428678-d072-49dd-b9c3-b7a96becd9a1","method":"POST","status":201,"durationMs":40}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces date eligibility and duplicate claim constraints
+{"requestId":"75d7d146-a46e-4edb-bcb0-1832f0240b26","method":"POST","status":201,"durationMs":8}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces date eligibility and duplicate claim constraints
+{"requestId":"9d65b405-f69c-4ba7-8d64-d257850babf5","method":"POST","status":409,"durationMs":8}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"3dfd6a1f-e112-45f1-bd25-fe0b0509b4d8","method":"POST","status":201,"durationMs":19}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"5063b79a-ddbf-433f-aef6-b5c2968b6146","method":"POST","status":200,"durationMs":16}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"bebc9122-5438-4762-aa90-5d65483a4d53","method":"POST","status":201,"durationMs":18}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"1ce9e667-38b0-499b-8324-4e9286b723ef","method":"POST","status":201,"durationMs":76}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"9a738918-673d-49bc-8b0f-77d570353186","method":"GET","status":404,"durationMs":5}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"ef5ce4ad-785c-438c-addc-d5da77a960a2","method":"GET","status":404,"durationMs":4}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"9ef81a8b-b10f-4aec-9848-01fe1232d27a","method":"GET","status":200,"durationMs":8}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"589e291d-b2d8-4094-ab34-cd17eff0ecd6","method":"GET","status":200,"durationMs":7}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"d8276a4b-1937-4006-8351-cbe3a57a307a","method":"POST","status":200,"durationMs":19}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"e968be1f-7d37-4460-90d6-159f71f38221","method":"POST","status":200,"durationMs":35}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"28af36da-88e8-4216-96a6-03b218b0f85c","method":"POST","status":422,"durationMs":10}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"5d82989e-2322-4952-a978-35a8d628ed8f","method":"POST","status":200,"durationMs":14}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"3eb258cc-4a55-48cd-b447-0ada112166a3","method":"POST","status":200,"durationMs":19}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"6ad7d47f-6e20-410d-90b8-ab51a33d721e","method":"POST","status":409,"durationMs":19}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"1f655982-0153-4c1c-91e8-ba2e86f1646c","method":"POST","status":200,"durationMs":17}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"e5c9a85d-0359-4298-aa09-5c2de41d91a8","method":"POST","status":200,"durationMs":15}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"aa074de5-61bf-4aa9-aef5-580f727dc919","method":"POST","status":200,"durationMs":31}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"50b5cdf5-f3aa-4d06-b2d6-3c2ee5c88438","method":"POST","status":200,"durationMs":33}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > enforces document ownership, stops double approvals and pays once
+{"requestId":"df7ceec3-6615-4dcb-a96f-75121bfd0b1c","method":"POST","status":409,"durationMs":6}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > rejects unsigned webhooks and deduplicates signed events
+{"requestId":"bec23481-679b-4d23-abd2-40833455bd35","method":"POST","status":401,"durationMs":1}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > rejects unsigned webhooks and deduplicates signed events
+{"requestId":"82dd9e24-993f-44c7-b5a8-afce6bb41913","method":"POST","status":200,"durationMs":4}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > rejects unsigned webhooks and deduplicates signed events
+{"requestId":"1e26a6b2-68c1-4b3b-a980-1150a94a7c07","method":"POST","status":200,"durationMs":2}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > supports underwriting to policy issuance across roles
+{"requestId":"d0e81200-1e71-464e-9173-0d9ed120899f","method":"POST","status":200,"durationMs":37}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > supports underwriting to policy issuance across roles
+{"requestId":"7491dc5d-a231-4ddf-8b92-77fd1bada5aa","method":"POST","status":201,"durationMs":19}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > supports underwriting to policy issuance across roles
+{"requestId":"2efb54e8-c9ce-4308-96f3-6d935f6be38d","method":"POST","status":409,"durationMs":6}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > supports underwriting to policy issuance across roles
+{"requestId":"a38fdfc5-1954-486a-8c71-f60807a2b5b2","method":"POST","status":200,"durationMs":21}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > supports underwriting to policy issuance across roles
+{"requestId":"b834e06f-6566-4c0d-b1db-55e68d3f9f1b","method":"POST","status":200,"durationMs":16}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > records rejection and a separate appeal decision
+{"requestId":"e1917662-4eb7-4267-9bb0-4536da3275bf","method":"POST","status":201,"durationMs":25}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > records rejection and a separate appeal decision
+{"requestId":"088d894a-7882-4d9f-bf30-f032efeb3624","method":"POST","status":200,"durationMs":13}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > records rejection and a separate appeal decision
+{"requestId":"59802192-2712-4704-93e1-144058a7e190","method":"POST","status":201,"durationMs":27}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > records rejection and a separate appeal decision
+{"requestId":"8b63548c-a7cc-4747-8ef8-22784af92f66","method":"POST","status":200,"durationMs":13}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > records rejection and a separate appeal decision
+{"requestId":"4305e817-d055-4a9b-857f-a01ad8414f3d","method":"POST","status":200,"durationMs":15}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > records rejection and a separate appeal decision
+{"requestId":"a0685183-0c90-4f00-b9c7-46680693a672","method":"POST","status":200,"durationMs":14}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > records rejection and a separate appeal decision
+{"requestId":"5e27574e-564d-4cc5-ab54-5a85879115a7","method":"POST","status":200,"durationMs":15}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > records rejection and a separate appeal decision
+{"requestId":"92857a0f-de1e-4497-865f-77b43eee720c","method":"POST","status":200,"durationMs":12}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > records rejection and a separate appeal decision
+{"requestId":"f83c0a4e-c8c8-448c-986d-e235edbc6efa","method":"POST","status":200,"durationMs":14}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > records rejection and a separate appeal decision
+{"requestId":"3755a3b6-7bda-4cbf-84c6-6d3843db05f2","method":"POST","status":409,"durationMs":7}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > lets assigned agents rate quotes without giving unrelated users access
+{"requestId":"9939b80b-9a6c-470f-8fe1-89bb5cc0f196","method":"POST","status":200,"durationMs":36}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > lets assigned agents rate quotes without giving unrelated users access
+{"requestId":"c0b8e370-aa3d-4e48-94f9-0d86c4de72c1","method":"POST","status":201,"durationMs":42}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > lets assigned agents rate quotes without giving unrelated users access
+{"requestId":"029411ed-2373-49b1-8b73-03b84872fa3a","method":"POST","status":201,"durationMs":26}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > lets assigned agents rate quotes without giving unrelated users access
+{"requestId":"70c639bf-bcf0-40a5-b689-1f31cbfdeb24","method":"POST","status":200,"durationMs":17}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > lets assigned agents rate quotes without giving unrelated users access
+{"requestId":"61f692d3-a606-4c31-abef-febf1e56d06a","method":"GET","status":200,"durationMs":7}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > changes a user's role and revokes their previous session
+{"requestId":"cd122405-03aa-4ab7-a763-1c2ffa496b5b","method":"POST","status":201,"durationMs":41}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > changes a user's role and revokes their previous session
+{"requestId":"e5d6c34b-5882-4ea4-b816-004bb7c424bc","method":"GET","status":200,"durationMs":2}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > changes a user's role and revokes their previous session
+{"requestId":"e6e4b52f-b2e5-4e26-9148-694295dad273","method":"POST","status":403,"durationMs":6}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > changes a user's role and revokes their previous session
+{"requestId":"1ab146e6-4ee1-4e29-a7c8-c3ecf15c1281","method":"POST","status":200,"durationMs":11}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > changes a user's role and revokes their previous session
+{"requestId":"178aedba-eddf-468d-ad05-f526e8364c94","method":"GET","status":401,"durationMs":3}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > applies endorsements and guards out-of-window renewals
+{"requestId":"ac8a8265-5971-48a2-b0e4-4ed43692b286","method":"POST","status":201,"durationMs":31}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > applies endorsements and guards out-of-window renewals
+{"requestId":"79c4340f-1785-4370-93c9-5c8a7d07f68a","method":"POST","status":200,"durationMs":17}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > applies endorsements and guards out-of-window renewals
+{"requestId":"a73fe455-cf53-4b21-b538-bbada95815e1","method":"POST","status":201,"durationMs":21}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > applies endorsements and guards out-of-window renewals
+{"requestId":"56214ec2-ed16-41e0-b85b-2bd6495db2ad","method":"POST","status":403,"durationMs":6}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > applies endorsements and guards out-of-window renewals
+{"requestId":"a3e0373c-42da-4364-bc78-b49b265b459e","method":"POST","status":200,"durationMs":9}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > applies endorsements and guards out-of-window renewals
+{"requestId":"d1d1cf22-5b9e-4a31-9b68-fb08de2b1479","method":"POST","status":409,"durationMs":5}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > applies endorsements and guards out-of-window renewals
+{"requestId":"bc99da9e-7347-4cf8-8cb3-48245e2d18e5","method":"POST","status":409,"durationMs":7}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > applies endorsements and guards out-of-window renewals
+{"requestId":"d5abcd9f-ba9c-4a0f-ae40-fcb82711c77a","method":"POST","status":200,"durationMs":10}
+
+stdout | test/api.test.ts > InsureCore API with PostgreSQL > applies endorsements and guards out-of-window renewals
+{"requestId":"dd0f151b-c636-4e8f-9655-f91cf8f380b1","method":"POST","status":409,"durationMs":7}
+
+ ✓ test/api.test.ts (13 tests) 2411ms
+   ✓ InsureCore API with PostgreSQL (13)
+     ✓ enforces document ownership, stops double approvals and pays once 403ms
+
+ Test Files  1 passed (1)
+      Tests  13 passed (13)
+   Start at  16:55:59
+   Duration  3.20s (tests 80%, import 19%, transform 1%)
+
+JUNIT report written to D:/Ayush/Assessment 12/InsureCore/evidence/assessment-12-testing/vitest.xml
+
+> test:e2e
+> playwright test
+
+
+Running 10 tests using 1 worker
+
+(node:32608) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 test\portal.spec.ts:16:3 › policyholder workspace loads live data (1.2s)
+  ok  2 test\portal.spec.ts:16:3 › agent workspace loads live data (425ms)
+  ok  3 test\portal.spec.ts:16:3 › underwriter workspace loads live data (472ms)
+  ok  4 test\portal.spec.ts:16:3 › claims workspace loads live data (532ms)
+  ok  5 test\portal.spec.ts:16:3 › finance workspace loads live data (602ms)
+  ok  6 test\portal.spec.ts:16:3 › admin workspace loads live data (711ms)
+  ok  7 test\portal.spec.ts:26:1 › register, request quote, and issue policy (1.5s)
+  ok  8 test\portal.spec.ts:56:1 › mobile dashboard navigation (737ms)
+  ok  9 test\portal.spec.ts:66:1 › submit supporting evidence and verify its download (1.3s)
+  ok 10 test\portal.spec.ts:95:1 › renders the Express Swagger contract (866ms)
+
+  10 passed (9.4s)
+found 0 vulnerabilities
+found 0 vulnerabilities

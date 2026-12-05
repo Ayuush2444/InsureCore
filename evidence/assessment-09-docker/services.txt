@@ -1,0 +1,8 @@
+NAME                     IMAGE                                                                     COMMAND                  SERVICE     CREATED          STATUS                    PORTS
+insurecore-analytics-1   sha256:3027d36be81df62c19fcd1d4892f00c5e7ca70e035844e6410da5c5991f8418e   "uvicorn app:app --h…"   analytics   4 minutes ago    Up 4 minutes (healthy)    127.0.0.1:12812->8000/tcp
+insurecore-api-1         sha256:021b27635a12f690d18d9ef89c924330ee376d28fd064d158a88ca3b7f122b7b   "docker-entrypoint.s…"   api         4 minutes ago    Up 4 minutes (healthy)    127.0.0.1:12412->4000/tcp
+insurecore-frontend-1    insurecore-frontend                                                       "docker-entrypoint.s…"   frontend    2 minutes ago    Up 2 minutes (healthy)    127.0.0.1:12312->3000/tcp
+insurecore-postgres-1    postgres:17-alpine                                                        "docker-entrypoint.s…"   postgres    16 minutes ago   Up 16 minutes (healthy)   127.0.0.1:56432->5432/tcp
+insurecore-proxy-1       caddy:2-alpine                                                            "caddy run --config …"   proxy       2 minutes ago    Up 2 minutes              127.0.0.1:14412->443/tcp
+insurecore-redis-1       redis:7-alpine                                                            "docker-entrypoint.s…"   redis       16 minutes ago   Up 12 seconds (healthy)   127.0.0.1:57379->6379/tcp
+insurecore-worker-1      sha256:03f17926b11cad777d98ec38d96a88c65b922e54f7c4bad37ae0656879fedab0   "docker-entrypoint.s…"   worker      4 minutes ago    Up 3 minutes              
